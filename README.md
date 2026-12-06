@@ -1,6 +1,6 @@
 # Willkommen
 
-Willkommen im offiziellen Regelwerk von **Solaris City**.
+Willkommen im offiziellen Regelwerk von **Vortex City**.
 
 Hier findest du alle Regeln und Richtlinien, die auf unserem Server gelten. Bitte lies dir alle relevanten Abschnitte sorgfältig durch, bevor du dem Server beitrittst.\
 \

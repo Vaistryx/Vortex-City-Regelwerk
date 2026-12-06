@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Raubüberfälle
@@ -72,7 +74,7 @@ Folgende Einschränkungen gelten zusätzlich:
 **Als legale Gegenstände gelten unter anderem:**
 
 * Shop-Gegenstände\
-  &#xNAN;_(Ausgenommen sind Gegenstände aus dem Schwarzmarkt, dem Waffenladen – außer Fallschirme –, Tracker sowie Handys.)_
+  _(Ausgenommen sind Gegenstände aus dem Schwarzmarkt, dem Waffenladen – außer Fallschirme –, Tracker sowie Handys.)_
 * Staatliche Ausrüstung, beispielsweise Taser, Kampfpistolen oder Staatswesten.
 
 #### § 1.4 Server Restart

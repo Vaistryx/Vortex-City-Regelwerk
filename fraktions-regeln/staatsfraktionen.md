@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Staatsfraktionen
@@ -25,11 +27,10 @@ layout:
 
 Als Staatsfraktionen gelten:
 
-* SCPD
-* SCSD
-* SCMD
-* FIB
-* USMS
+* VCBP
+* VCSD
+* VCRD
+* VCHD
 * DOJ
 
 ***
